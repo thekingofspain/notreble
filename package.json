@@ -1,0 +1,42 @@
+{
+  "name": "notreble",
+  "version": "0.1.0",
+  "description": "All about that bass-ui. shadcn CLI wrapper that moves inline Tailwind classes (treble) into CSS Modules — and back again.",
+  "type": "module",
+  "bin": {
+    "notreble": "./dist/cli.js"
+  },
+  "scripts": {
+    "dev": "tsx watch src/cli.ts",
+    "build": "tsc && chmod +x dist/cli.js",
+    "test": "npx tsx --test test/**/*.test.ts",
+    "prepublishOnly": "npm run build"
+  },
+  "dependencies": {
+    "picocolors": "^1.1.0",
+    "ts-morph": "^21.0.0"
+  },
+  "devDependencies": {
+    "@types/node": "^20.19.37",
+    "tsx": "^4.7.0",
+    "typescript": "^5.3.0"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "keywords": [
+    "shadcn",
+    "base-ui",
+    "css-modules",
+    "tailwind",
+    "cli"
+  ],
+  "peerDependencies": {
+    "shadcn": ">=4.0.0"
+  },
+  "peerDependenciesMeta": {
+    "shadcn": {
+      "optional": false
+    }
+  }
+}
